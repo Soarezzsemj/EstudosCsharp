@@ -1,0 +1,14 @@
+C:\Users\Soarezz\Desktop\EstudosCsharp\bin\Debug\net8.0\EstudosCsharp.exe
+C:\Users\Soarezz\Desktop\EstudosCsharp\bin\Debug\net8.0\EstudosCsharp.deps.json
+C:\Users\Soarezz\Desktop\EstudosCsharp\bin\Debug\net8.0\EstudosCsharp.runtimeconfig.json
+C:\Users\Soarezz\Desktop\EstudosCsharp\bin\Debug\net8.0\EstudosCsharp.dll
+C:\Users\Soarezz\Desktop\EstudosCsharp\bin\Debug\net8.0\EstudosCsharp.pdb
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\EstudosCsharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\EstudosCsharp.AssemblyInfoInputs.cache
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\EstudosCsharp.AssemblyInfo.cs
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\EstudosCsharp.csproj.CoreCompileInputs.cache
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\EstudosCsharp.dll
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\refint\EstudosCsharp.dll
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\EstudosCsharp.pdb
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\EstudosCsharp.genruntimeconfig.cache
+C:\Users\Soarezz\Desktop\EstudosCsharp\obj\Debug\net8.0\ref\EstudosCsharp.dll
